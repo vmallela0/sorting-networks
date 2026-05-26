@@ -1,0 +1,10 @@
+PT push: n=14, target=50, K=8, iters=800000
+PT: K=8 chains, T=['0.080', '0.140', '0.245', '0.428', '0.748', '1.308', '2.287', '4.000']
+   initial Es: [5, 25, 31, 35, 33, 43, 55, 55]
+  iter    4597  chain0  E=4
+  iter    7328  chain0  E=3
+  iter    8620  chain0  E=2
+  iter   43725  chain0  E=1
+
+best E = 1, t = 32.0s
+swap accept rate: 50/777 = 6.4%

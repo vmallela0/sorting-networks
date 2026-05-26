@@ -1,0 +1,59 @@
+=== systematic n=15 push 56 -> 55, 56 drop positions × 200000 iters each ===
+  drop k= 0 (was (1, 2))  E=7  t_drop=16.5s  t_total=16.8s
+  drop k= 1 (was (3, 10))  E=7  t_drop=16.5s  t_total=33.5s
+  drop k= 2 (was (4, 14))  E=7  t_drop=16.5s  t_total=50.3s
+  drop k= 3 (was (5, 8))  E=7  t_drop=16.5s  t_total=67.1s
+  drop k= 4 (was (6, 13))  E=7  t_drop=16.6s  t_total=83.9s
+  drop k= 5 (was (7, 12))  E=7  t_drop=16.7s  t_total=100.9s
+  drop k= 6 (was (9, 11))  E=7  t_drop=17.1s  t_total=118.3s
+  drop k= 7 (was (0, 14))  E=7  t_drop=17.1s  t_total=135.7s
+  drop k= 8 (was (1, 5))  E=10  t_drop=17.2s  t_total=153.1s
+  drop k= 9 (was (2, 8))  E=11  t_drop=17.3s  t_total=170.7s
+  drop k=10 (was (3, 7))  E=10  t_drop=17.7s  t_total=188.6s
+  drop k=11 (was (6, 9))  E=10  t_drop=17.9s  t_total=206.8s
+  drop k=12 (was (10, 12))  E=11  t_drop=18.0s  t_total=225.0s
+  drop k=13 (was (11, 13))  E=11  t_drop=18.1s  t_total=243.3s
+  drop k=14 (was (0, 7))  E=10  t_drop=18.0s  t_total=261.6s
+  drop k=15 (was (1, 6))  E=8  t_drop=18.0s  t_total=279.9s
+  drop k=16 (was (2, 9))  E=13  t_drop=17.9s  t_total=298.1s
+  drop k=17 (was (4, 10))  E=10  t_drop=18.0s  t_total=316.3s
+  drop k=18 (was (5, 11))  E=13  t_drop=24.9s  t_total=341.5s
+  drop k=19 (was (8, 13))  E=11  t_drop=24.0s  t_total=365.8s
+  drop k=20 (was (12, 14))  E=10  t_drop=24.2s  t_total=390.4s
+  drop k=21 (was (0, 6))  E=8  t_drop=23.8s  t_total=414.6s
+  drop k=22 (was (2, 4))  E=13  t_drop=23.7s  t_total=438.7s
+  drop k=23 (was (3, 5))  E=8  t_drop=23.7s  t_total=462.7s
+  drop k=24 (was (7, 11))  E=11  t_drop=23.7s  t_total=486.8s
+  drop k=25 (was (8, 10))  E=13  t_drop=24.1s  t_total=511.3s
+  drop k=26 (was (9, 12))  E=13  t_drop=23.9s  t_total=535.6s
+  drop k=27 (was (13, 14))  E=8  t_drop=23.9s  t_total=559.8s
+  drop k=28 (was (0, 3))  E=5  t_drop=23.8s  t_total=584.0s
+  drop k=29 (was (1, 2))  E=5  t_drop=23.8s  t_total=608.1s
+  drop k=30 (was (4, 7))  E=7  t_drop=23.8s  t_total=632.3s
+  drop k=31 (was (5, 9))  E=7  t_drop=23.8s  t_total=656.5s
+  drop k=32 (was (6, 8))  E=7  t_drop=24.4s  t_total=681.3s
+  drop k=33 (was (10, 11))  E=5  t_drop=24.0s  t_total=705.6s
+  drop k=34 (was (12, 13))  E=5  t_drop=23.9s  t_total=729.9s
+  drop k=35 (was (0, 1))  E=3  t_drop=24.2s  t_total=754.4s
+  drop k=36 (was (2, 3))  E=6  t_drop=23.8s  t_total=778.6s
+  drop k=37 (was (4, 6))  E=4  t_drop=24.3s  t_total=803.3s
+  drop k=38 (was (7, 9))  E=4  t_drop=23.9s  t_total=827.5s
+  drop k=39 (was (10, 12))  E=6  t_drop=23.9s  t_total=851.7s
+  drop k=40 (was (11, 13))  E=3  t_drop=24.0s  t_total=876.0s
+  drop k=41 (was (1, 2))  E=2  t_drop=23.8s  t_total=900.2s
+  drop k=42 (was (3, 5))  E=3  t_drop=23.8s  t_total=924.4s
+  drop k=43 (was (8, 10))  E=3  t_drop=24.4s  t_total=949.2s
+  drop k=44 (was (11, 12))  E=2  t_drop=23.8s  t_total=973.3s
+  drop k=45 (was (3, 4))  E=3  t_drop=23.8s  t_total=997.5s
+  drop k=46 (was (5, 6))  E=3  t_drop=23.8s  t_total=1021.7s
+  drop k=47 (was (7, 8))  E=3  t_drop=24.2s  t_total=1046.2s
+  drop k=48 (was (9, 10))  E=3  t_drop=23.9s  t_total=1070.4s
+  drop k=49 (was (2, 3))  E=1  t_drop=23.9s  t_total=1094.6s
+  drop k=50 (was (4, 5))  E=2  t_drop=24.4s  t_total=1119.4s
+  drop k=51 (was (6, 7))  E=3  t_drop=23.9s  t_total=1143.6s
+  drop k=52 (was (8, 9))  E=2  t_drop=23.9s  t_total=1167.8s
+  drop k=53 (was (10, 11))  E=1  t_drop=32.4s  t_total=1200.6s
+  drop k=54 (was (5, 6))  E=1  t_drop=48.4s  t_total=1249.5s
+  drop k=55 (was (7, 8))  E=1  t_drop=56.3s  t_total=1306.5s
+
+final best E = 1

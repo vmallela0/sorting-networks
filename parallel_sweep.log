@@ -1,0 +1,43 @@
+=== parallel SOTA-size sweep n=13..17 ===
+procs=18  deadline=1500.0s  total_jobs=566
+  target n=13: 45 -> 44  (500000 iters/job)
+  target n=14: 51 -> 50  (400000 iters/job)
+  target n=15: 56 -> 55  (300000 iters/job)
+  target n=16: 60 -> 59  (220000 iters/job)
+  target n=17: 71 -> 70  (150000 iters/job)
+
+[    20s] n=13 45->44  NEW BEST E=6  (drop k=0, 20s/job, 1/566 done)
+[    29s] n=14 51->50  NEW BEST E=8  (drop k=1, 29s/job, 5/566 done)
+[    29s] n=14 51->50  NEW BEST E=6  (drop k=3, 29s/job, 6/566 done)
+[    40s] n=13 45->44  NEW BEST E=4  (drop k=4, 20s/job, 9/566 done)
+[    42s] n=15 56->55  NEW BEST E=7  (drop k=1, 42s/job, 10/566 done)
+[    64s] n=16 60->59  NEW BEST E=8  (drop k=2, 63s/job, 17/566 done)
+[    95s] n=17 71->70  NEW BEST E=8  (drop k=1, 93s/job, 29/566 done)
+[    95s] n=17 71->70  NEW BEST E=4  (drop k=0, 93s/job, 30/566 done)
+[   195s] n=17 71->70  NEW BEST E=3  (drop k=8, 98s/job, 62/566 done)
+[   205s] n=14 51->50  NEW BEST E=4  (drop k=14, 32s/job, 64/566 done)
+[   432s] n=15 56->55  NEW BEST E=5  (drop k=28, 47s/job, 141/566 done)
+[   434s] n=13 45->44  NEW BEST E=3  (drop k=30, 22s/job, 142/566 done)
+[   489s] n=14 51->50  NEW BEST E=2  (drop k=33, 33s/job, 160/566 done)
+[   493s] n=13 45->44  NEW BEST E=2  (drop k=34, 22s/job, 162/566 done)
+[   517s] n=16 60->59  NEW BEST E=5  (drop k=32, 69s/job, 168/566 done)
+[   536s] n=15 56->55  NEW BEST E=3  (drop k=35, 47s/job, 176/566 done)
+[   613s] n=13 45->44  NEW BEST E=1  (drop k=42, 22s/job, 202/566 done)
+[   621s] n=16 60->59  NEW BEST E=3  (drop k=39, 69s/job, 203/566 done)
+[   627s] n=15 56->55  NEW BEST E=2  (drop k=41, 47s/job, 205/566 done)
+[   686s] n=14 51->50  NEW BEST E=1  (drop k=46, 32s/job, 225/566 done)
+[   711s] n=16 60->59  NEW BEST E=2  (drop k=45, 69s/job, 233/566 done)
+[   747s] n=15 56->55  NEW BEST E=1  (drop k=49, 47s/job, 246/566 done)
+[   831s] n=16 60->59  NEW BEST E=1  (drop k=53, 69s/job, 273/566 done)
+[   864s] n=17 71->70  NEW BEST E=2  (drop k=53, 100s/job, 284/566 done)
+[  1058s] n=17 71->70  NEW BEST E=1  (drop k=66, 100s/job, 349/566 done)
+[  1500s] deadline reached after 489 jobs
+
+=== summary: best primary energy reached per n (0 = SOTA beaten) ===
+  n=13  45->44:  best_E=1
+  n=14  51->50:  best_E=1
+  n=15  56->55:  best_E=1
+  n=16  60->59:  best_E=1
+  n=17  71->70:  best_E=1
+
+No SOTA improvement found (expected). Closest = min best_E above.

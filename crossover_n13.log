@@ -1,0 +1,5 @@
+crossover-seeded SA, n=13 target=44, 20 hybrids x 800k iters
+  trial  0 cut45=12 cut46=25  E=5  t=253.3s
+  trial  1 cut45=9 cut46=14  E=3  t=329.7s
+  trial  2 cut45=35 cut46=35  E=3  t=330.1s
+  trial  3 cut45=10 cut46=34  E=3  t=576.1s

@@ -1,0 +1,32 @@
+### n=13  45->44   restarts=4  iters=600000
+### each restart starts from the SOTA seed (sa_push drops 1 comparator)
+
+  lam=0.0    restart 0: E=6  (20.7s)
+  lam=0.0    restart 1: E=9  (17.5s)
+  lam=0.0    restart 2: E=6  (17.6s)
+  lam=0.0    restart 3: E=10  (17.5s)
+  => lam=0.0    best_E=6  per-restart=[6, 9, 6, 10]  <=1: 0/4  total=73.5s
+
+  lam=0.05   restart 0: E=6  (25.3s)
+  lam=0.05   restart 1: E=9  (25.4s)
+  lam=0.05   restart 2: E=6  (25.6s)
+  lam=0.05   restart 3: E=10  (25.7s)
+  => lam=0.05   best_E=6  per-restart=[6, 9, 6, 10]  <=1: 0/4  total=102.2s
+
+  lam=0.15   restart 0: E=6  (25.6s)
+  lam=0.15   restart 1: E=9  (25.8s)
+  lam=0.15   restart 2: E=6  (26.0s)
+  lam=0.15   restart 3: E=10  (26.0s)
+  => lam=0.15   best_E=6  per-restart=[6, 9, 6, 10]  <=1: 0/4  total=103.6s
+
+  lam=0.4    restart 0: E=6  (25.8s)
+  lam=0.4    restart 1: E=9  (25.8s)
+  lam=0.4    restart 2: E=6  (25.8s)
+  lam=0.4    restart 3: E=10  (25.9s)
+  => lam=0.4    best_E=6  per-restart=[6, 9, 6, 10]  <=1: 0/4  total=103.5s
+
+### summary (best primary E per lambda; 0 would beat SOTA):
+   lambda=0.0     best_E=6   restarts=[6, 9, 6, 10]
+   lambda=0.05    best_E=6   restarts=[6, 9, 6, 10]
+   lambda=0.15    best_E=6   restarts=[6, 9, 6, 10]
+   lambda=0.4     best_E=6   restarts=[6, 9, 6, 10]
